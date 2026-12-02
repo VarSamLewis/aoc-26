@@ -66,13 +66,6 @@
 
             shellHook = ''
               export ERL_AFLAGS="-kernel shell_history enabled"
-              echo "== Elixir / AoC 2026 =="
-              echo "Elixir: $(elixir --version | head -n 1)"
-              echo ""
-              echo "Run a script:  exs hello-world.exs"
-              echo "REPL:          iex"
-              echo "Perf stats:    perf stat -ddd -- <cmd>"
-              echo ""
             '';
           };
         }
