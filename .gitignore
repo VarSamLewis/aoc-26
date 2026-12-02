@@ -1,0 +1,18 @@
+# Erlang / Elixir
+erl_crash.dump
+_build/
+deps/
+.elixir_ls/
+*.ez
+*.beam
+
+# Nix
+result
+result-*
+.direnv/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
